@@ -26,11 +26,13 @@ Do not interrogate the user. If they only say "make a plumber website", choose t
 
 At the few moments where the user's taste matters, ask ONE short question with 2–3 options, and mark your recommendation first. If your environment has a popup/question UI with selectable options, use it; otherwise ask in chat with numbered options. Never ask open-ended essay questions.
 
-Ask at these moments only:
+Ask at every media step, before and after:
 
 1. **Story idea** (before building): "I recommend [your chosen story, e.g. flooded kitchen → dry and calm]. Use this, or do you have your own idea?" Options: *Use recommended (Recommended)* / *I have my own idea* / *Show me 2 more ideas*.
-2. **Images ready** (after generating): show the problem and relief frames. "Images are ready. Start building with these, or regenerate?" Options: *Start building (Recommended)* / *Regenerate images* / *I will give my own images*.
-3. **Hero video** (when the site needs the clip): "The site is ready for the hero video. I wrote the exact prompt for Google Flow's free tier." Options: *I will render it in Flow* / *Use still images instead* / *I have a paid video MCP, generate it yourself*.
+2. **Before making images**: "I am about to generate the images. Do you have an idea for them, should I create them my way, or do you already have images ready?" Options: *You create them (Recommended)* / *I have an idea, I will explain* / *I already have images, I will give them*.
+3. **Images ready** (after generating): show the problem and relief frames. "Images are ready. Start building with these, or regenerate?" Options: *Start building (Recommended)* / *Regenerate images* / *I will give my own images*.
+4. **Before the hero video**: "Now the hero video. Do you have the details for it, should I write the prompt, or do you have your own idea? Explain it and I will write the prompt from it." Options: *You write the prompt (Recommended)* / *I have the details* / *I have my own idea, I will explain*.
+5. **Video generation — say this clearly, every time**: "One thing you must know: the video you have to render yourself, free, in Google Flow with the prompt I give you. The only way I can generate it myself is if you connect a video MCP — for example, if you have Higgsfield Pro, connect its MCP and I will generate the video for you." Options: *I will render it in Flow (Recommended)* / *I have Higgsfield Pro, I will connect the MCP* / *Use still images instead, no video*.
 
 Rules:
 
