@@ -13,6 +13,12 @@ Most AI-generated local business sites look generic, load slowly, and bury the p
 - **Speed rules** — image and video budgets so the site stays smooth on a mid-range phone
 - **Mobile-first checks** — tap targets, text sizes, and layout tests before calling it done
 
+## Media: the agent does almost everything
+
+- **Images: the agent generates them itself**, in the background, free — via Cloudflare Workers AI (10,000 free neurons/day, roughly 170 images, no credit card). No browser tabs, no placeholders.
+- **Hero video: you render ONE clip.** The agent writes the exact prompt and gives you the first/last frames. Google Flow's free tier (50 credits/day) covers it. Drop in `hero.mp4` and the agent finishes the site.
+- Have a paid video MCP like Higgsfield connected? The agent can render the clip itself too.
+
 ## Install
 
 Copy the skill folder into your agent's skills directory:
@@ -32,6 +38,7 @@ skills/premium-local-website/
 ├── SKILL.md          # the main instructions your agent follows
 └── references/
     ├── hero-story.md       # scroll-story hero patterns
+    ├── media-pipeline.md   # agent-made images, one user-made video
     ├── conversion.md       # call-first layout and trust placement
     └── quality-checklist.md # pre-launch checks
 ```

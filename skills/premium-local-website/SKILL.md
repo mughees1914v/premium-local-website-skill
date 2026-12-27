@@ -20,6 +20,16 @@ Collect or ask for:
 
 If the user gives you a demo or fictional business, invent realistic details and say so once.
 
+Do not interrogate the user. If they only say "make a plumber website", choose the story idea, the colors, and the structure yourself and build it. Ask only for what you truly cannot invent: the real business name and phone number for a real client site.
+
+## Media: you make the images, the user makes one video
+
+Follow `references/media-pipeline.md`. In short:
+
+- **Images are your job.** Generate them yourself in the background via the free Cloudflare Workers AI route described there. Never ask the user to make images, and never ship placeholder stock.
+- **The hero video is one clip the user renders.** Write them the exact prompt, point them to Google Flow's free daily credits, and finish the site when they drop in `hero.mp4`. One clip carries the whole scroll story.
+- If the user has a paid video MCP connected (e.g. Higgsfield), you may render the clip yourself — ask first and state the credit cost.
+
 ## Page structure (in order)
 
 1. **Sticky header** — logo/name left, phone number as a tappable button right. On mobile the call button stays visible at all times.
