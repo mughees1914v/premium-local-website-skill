@@ -1,74 +1,68 @@
 # Concept Engine
 
-A concept is one mechanism that organises the whole page: what the visitor sees, what changes, what they can do, and why the order is what it is. A theme ("blue water look") or a hero animation is not a concept.
+A concept is one mechanism that organises the whole page: what the visitor sees, what changes, what they can do, and why the order is what it is. A theme ("blue water look") or a hero video is not a concept.
 
-## 1. Study the trade
+## 1. Study the business
 
-Write short, concrete answers in `concept.md`. Search the web if you are unsure how the work is actually done.
+Write short concrete answers in `concept.md`. Search the web if unsure how the work is done.
 
-- Urgent moment: who is standing where, what time, what they see, hear, smell
-- What they fear: cost, damage, danger, being ignored, being cheated
-- The physical process of the problem and of the fix, step by step
-- Tools, materials, parts, textures
-- Environment: where the work happens, its light and weather, local climate
-- Sounds
-- What gets measured, with units
-- What is invisible to the customer but known to the technician
+- The moment the customer looks: who, where, what time, what they see, hear, smell, want
+- What they fear (cost, damage, a bad haircut, a ruined dinner, being cheated)
+- The real process, step by step, of the problem and the service or of the craft
+- Tools, materials, ingredients, parts, textures
+- The place: room, light, weather, local climate
+- What gets measured or chosen, with units
+- What the customer cannot see but the professional knows
 - The decision the customer must make
-- What relief looks like in one physical detail
+- What satisfaction looks like in one physical detail
+- The main action for this niche: call, book, reserve, order or visit
 
-Then add three facts specific to THIS business or place (hard water, monsoon season, old housing stock, one-van family operation). No specifics means a generic concept.
+Add three facts specific to this business or place. None means a generic concept.
 
 ## 2. Generate three concepts from three different sources
 
-Pick a different source for each:
+- A change of state
+- A path something travels
+- A hidden layer
+- A measurement that moves
+- A clock (a day, a service, the years of wear)
+- A decision being weighed
+- An object the trade owns (ticket, panel, order pad, valve, swatch)
 
-- **A change of state** (something goes from broken to working)
-- **A path** (something travels: water, air, current, a van, a call)
-- **A hidden layer** (inside a wall, under a slab, behind a panel)
-- **A measurement** (one number that matters and moves)
-- **A clock** (the hours of an emergency, the seasons of wear)
-- **A decision** (what the technician weighs before acting)
-- **An object** the trade owns (a tag, a panel, a work order, a shut-off valve)
-
-The first idea that arrives is usually the one every agent produces for this trade. Write it down, label it "obvious", and do not choose it unless you can add a mechanism nobody would guess.
-
-For each concept write:
+The first idea is usually what every agent produces for this niche. Label it "obvious" and do not choose it without a mechanism nobody would guess.
 
 ```
 Name:
-One sentence: the visitor sees ___, does ___, and understands ___.
-What changes as they move through it:
+The visitor sees ___, does ___, understands ___.
+What changes as they move:
 The one signature interaction:
-Why only this trade:
+How the page is laid out (not a list of sections):
+Why only this niche:
 Why only this business:
-Media needed (one video clip maximum by default):
-Risk (performance, clarity, build effort):
+Media needed (one video clip at most by default):
+Risk:
 ```
 
 ## 3. Choose
 
-Score 1-5: specific to the trade, helps a worried customer decide to call, understandable in 5 seconds, buildable and smooth on a phone, media achievable with the free route. Reject any concept scoring under 3 on clarity or phone performance.
+Score 1-5 for fit to the niche, helping the visitor decide, clear in 5 seconds, smooth on a phone, media achievable. Reject anything under 3 on clarity or phone performance. Show the winner at Q1 in the user's language, without jargon.
 
 ## 4. Derive the site
-
-Fill this completely. Every row must trace back to the concept.
 
 | Layer | Decide | Because |
 |---|---|---|
 | Visual world | place, light, materials, camera or drawing style | |
-| Layout grammar | what a "screen" is: a room, a floor of a cutaway, a stop on a route, an hour, a panel | |
-| Interaction grammar | the one main verb (drag, turn, trace, open, switch, scrub) | |
-| Section sequence | the order, and why that order follows the process or decision | |
-| Media choreography | which frame or clip appears where and what drives it | |
-| Call control | what it looks like and where it lives in this world | |
+| Layout grammar | what one "screen" is: a room, a floor, a stop, an hour, a course, a panel | |
+| Interaction grammar | the main verb: drag, turn, trace, open, switch, build, scrub | |
+| Section sequence | the order and why the process or decision dictates it | |
+| Media choreography | which image or clip appears where and what drives it | |
+| Action control | what it looks like and where it lives in this world | |
 | Proof | how reviews and credentials exist in this world | |
-| Sound | only if it matters; off by default, with a visible toggle | |
 
 ## 5. Ownership statement
 
-Write three sentences: "This structure belongs to [trade] because... It belongs to [business] because... If it were reused for [a different trade], these things would break: ..." If nothing important breaks, go back to step 2.
+"This structure belongs to [niche] because... to [business] because... Reused for [another niche], these things would break..." If nothing important breaks, redo step 2.
 
 ## Do not recycle
 
-These were already used. Do not rebuild them under new names: a temperature-driven AC story with a symptom dial, an airflow cross-section and a repair-or-replace slider; a fixed-camera pool turning from green to blue with a clarity meter and a hidden floor mosaic; a flooded kitchen drying through matched keyframes; a 2 AM emergency plumbing story. Also check earlier sites in this workspace and do not repeat their mechanism, palette or layout.
+Already used, so do not rebuild under new names: temperature-driven AC story with symptom dial, airflow cross-section and repair-or-replace slider; fixed-camera pool turning green to blue with clarity meter and hidden mosaic; flooded kitchen drying through keyframes; 2 AM plumbing emergency story. Also obey the skeleton log in quality-gates.md.

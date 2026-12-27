@@ -1,54 +1,47 @@
 # Section Invention
 
-Do not start from section names. Start from the questions a worried customer has, then give each answer a form that exists inside the concept.
+Do not start from section names. Start from what the visitor needs to know, then give each answer a form inside the concept.
 
-## The questions
+## Questions to answer
 
-1. Is this my problem, and do you fix it?
-2. How bad is it, and what do I do right now?
-3. What happens if I call?
-4. Can I trust you?
-5. Do you come to my area, and when?
-6. What could it cost, or how is price decided?
+Is this for me? What exactly do you offer? What happens if I act? Can I trust you? Where and when? What does it cost or how is price decided?
 
-Merge, reorder or answer several at once. Not every question deserves its own section. The count and length of sections must differ with the concept.
+Merge and reorder freely. Not every question needs a section. Add niche questions (menu, portfolio of cuts, insurance, availability).
 
-## The procedure for each answer
+## For each answer
 
-1. What is being communicated: a choice, a sequence, a place, a quantity, a comparison, an anatomy, evidence?
-2. How would this trade show that in real life? (job ticket, panel schedule, pipe run, moisture reading, dispatch log, material sample)
-3. What does the visitor do, and what changes because of it?
-4. What is the no-JavaScript and phone version?
-
-Matching data to form:
+1. Is it a choice, sequence, place, quantity, comparison, anatomy, collection or evidence?
+2. How does this niche show that in real life (job ticket, menu board, paint swatch, route sheet, appointment book)?
+3. What does the visitor do, and what changes?
+4. What is the phone and no-JavaScript version?
 
 | Content | Forms to consider |
 |---|---|
-| Choice between problems | point at the part on a diagram, pick a symptom, select a room |
-| Sequence | path, timeline, stages of one object changing |
-| Place | real map, route, coverage drawn from a base point |
-| Quantity | scale, gauge, ruler, meter tied to real input |
-| Comparison | before/after wipe, two cutaways, decision balance |
-| Anatomy | section drawing, exploded view, layers peeled |
-| Evidence | job records attached to places or problems, signed notes, photos with annotations |
+| Choice | point at a part, pick a symptom, select a room, build a plate |
+| Sequence | path, timeline, stages of one object |
+| Place | real map, route, coverage from a base |
+| Quantity | scale, ruler, meter tied to real input |
+| Comparison | wipe, two cutaways, balance |
+| Anatomy | section drawing, peeled layers, exploded view |
+| Collection (menu, styles) | one large changing stage, a printed list with a linked preview, a physical rack |
+| Evidence | records attached to places or services, annotated photos |
 
-This is a way of thinking, not a menu. Do not rotate through these.
+This is a way of thinking, not a menu to rotate.
 
 ## Rules
 
-- Services are never a row of icon-title-text cards by default.
-- Reviews are never three equal quote boxes with stars by default. Attach proof to the thing it proves: the review about a slab leak sits with slab leaks.
-- "How it works" is never three numbered circles.
-- A tool must produce a useful result that changes with input, and end with a call action that carries that result ("Call about: no cooling, unit 14 years old"). A dial that changes nothing is a card grid in costume.
-- Never present a guess as a diagnosis. For gas, electrical, structural or flooding danger, show the safety step and the phone number first.
-- Show prices or ranges only if the owner supplied them (or label them sample in a demo).
-- One plain text list of services and towns must exist somewhere, styled within the world.
-- Exactly one signature interaction gets the craft budget. Other sections are quiet and clear.
+- No card rows or card sliders for services, menu, team, reviews or gallery.
+- The phone layout is designed on its own. A column of identical blocks is a fail.
+- Attach proof to what it proves.
+- A process is never three numbered circles.
+- A tool must change its result with input and end in an action carrying that result. A dial that changes nothing is a card grid in costume.
+- Never present a guess as a diagnosis (medical, gas, electrical, structural). Show the safety step and contact first.
+- One signature interaction gets the craft budget. The rest is quiet and clear.
 
-## Section map format
+## Section map
 
 ```
-# | Visitor question | Form | What changes | Screen height | Phone version | Call access
+# | Visitor question | Form | What changes | Height | Phone layout | Action access
 ```
 
-No two neighbouring rows may share the same form or the same composition.
+Neighbouring rows may not share a form or composition.

@@ -1,68 +1,106 @@
 ---
 name: premium-local-website
-description: Design and build concept-driven websites for local service businesses (plumbers, HVAC, pool cleaning, electricians, roofers, landscapers, dentists and similar) that turn visitors into phone calls. Each site gets its own concept, structure, interactions and media instead of a template. Use for any local business, trades or service company website, redesign, demo or client mockup.
+description: Guided, concept-driven website builder for local businesses in any niche (plumbers, pool service, restaurants, auto detailing, dentists, barbers, HVAC, roofers and more). Asks step by step about idea, details, images and video, then builds a site with its own unique structure that drives calls, bookings or orders. Use when the user wants a website, redesign or demo for a local business, or writes "start" after calling this skill.
 ---
 
 # Premium Local Website
 
 Two jobs, both mandatory:
 
-1. The phone rings.
-2. The site could only belong to this business and this trade.
+1. The visitor can act at once (call, book, reserve, order or visit).
+2. The site could only belong to this business and this niche.
 
-A beautiful site that hides the phone fails. A usable site that looks like every AI-built local page also fails.
+**There is no default page structure.** Hero, then rows of equal cards, stacked one under another on a phone or put in a slider, is the failure this skill exists to prevent.
 
-**There is no default page structure.** If you catch yourself writing hero, trust bar, service cards, steps, reviews, area, call banner, stop. That is the failure this skill exists to prevent.
+## How a session runs
 
-## Workflow
+The user calls the skill with a sentence such as "I want to build a website for plumbers", or just "start". Do not build anything yet. Ask the questions below in order.
 
-Follow in order. Do not write site code before step 4.
+### Question rules
+
+- Use the popup or question tool if there is one. Otherwise ask in chat with numbered options.
+- One question per message. Wait for the answer.
+- 2-3 options, recommended first, marked "(Recommended)". The user may always type something else.
+- Ask in the language and script the user writes in. Website content is English unless the user or the business needs another language.
+- Do not ask again what the user already said.
+- Ask nothing outside these questions unless you are blocked, or about to spend money or credits.
+
+### Q0. Niche (only if missing)
+"Which kind of business is the website for?" Skip if the first message names it.
+
+### Q1. Idea
+"Do you have an idea for the website, or should I suggest one?"
+- Suggest one for me (Recommended)
+- I have my own idea
+
+Own idea: listen, then shape it with `references/concept-engine.md` without replacing it. Say plainly if part of it will be slow, confusing or unbuildable, and offer a fix.
+
+Then show the concept in plain words (name, what the visitor sees and does, how the page is laid out) and ask:
+- Use this (Recommended)
+- Show me a different one
+- I want changes
+
+Do not go on until it is approved.
+
+### Q2. Details
+"Business name, city, phone, services and hours. Will you give them, or should I fill them in?"
+- Fill them in with sample details (Recommended)
+- I will give the details
+
+Sample details are international by default: USA, UK or Canada (Australia also fine), matching currency, spelling and units. Use another country only if the user asks. Rules:
+- Fictional business name. Fictional phone numbers only: 555-0100 to 555-0199 (US, Canada), 020 7946 0000-0999 or 07700 900000-900999 (UK), ACMA drama numbers (Australia).
+- Sample reviews and prices are visibly labelled "Sample". No invented licence numbers or certifications.
+- Real client: use only what the user supplies. Never invent anything about a real business; leave it out.
+
+### Q3. Images
+"How should the images be made?"
+- I will create them myself, free (Recommended)
+- Use Higgsfield (connect its MCP; needs a paid plan and uses your credits)
+
+The user can also hand over their own images at any time.
+
+### Q4. Images ready
+Show the key frames.
+- Start with these (Recommended)
+- Regenerate
+- I will give my own
+
+### Q5. Video
+Say what applies, briefly:
+"For the video you have two ways. You render it free in Google Flow: I give you the start image, end image and prompt, you generate it and give me the file. I cannot operate Flow for you. Or I generate it through Higgsfield MCP, which is paid and uses your credits."
+- I will render it in Flow (Recommended)
+- Use Higgsfield
+- No video, use still images
+
+If Higgsfield is already connected, do not ask to connect it again: name the option "Use the connected Higgsfield". State model and cost and get a yes before every paid generation.
+
+### Q6. Video received
+Show the first, middle and last frame.
+- Use it (Recommended)
+- I will render it again
+- Use still images instead
+
+If the concept needs no video, skip Q5 and Q6 and say so in one line.
+
+## Then build
 
 | Step | Do | Read | Output |
 |---|---|---|---|
-| 1 | Gather facts | this file | facts block in `concept.md` |
-| 2 | Invent the concept | `references/concept-engine.md` | `concept.md` |
-| 3 | Invent sections and design language | `references/section-invention.md`, `references/design-system.md`, `references/anti-slop.md` | section map and tokens in `concept.md` |
-| 4 | Greybox the page and check its outline | `references/quality-gates.md` (silhouette) | unstyled page |
-| 5 | Make media | `references/media-pipeline.md` | `media/` |
-| 6 | Build | `references/motion-and-performance.md`, `references/conversion.md` | site |
-| 7 | Pass every gate | `references/quality-gates.md` | `qa-report.md` |
+| After Q1 | Invent and record the concept | `references/concept-engine.md` | `concept.md` |
+| After Q2 | Invent sections and design language | `references/section-invention.md`, `references/design-system.md`, `references/anti-slop.md` | section map, tokens |
+| Before images | Greybox the page, compare its skeleton with earlier sites | `references/quality-gates.md` | unstyled page |
+| Q3-Q6 | Make media | `references/media-pipeline.md` | `media/` |
+| Build | Code the site | `references/motion-and-performance.md`, `references/conversion.md` | site |
+| Finish | Pass every gate | `references/quality-gates.md` | `qa-report.md` |
 
-Read each reference at its step, not from memory.
-
-## Facts
-
-Needed: business name, trade, city, service area, phone, main services, rating and review count, differentiators, existing brand assets.
-
-- Real client: ask only for what cannot be invented (name, phone). Ask once for the rest and omit what is not supplied. Never invent ratings, reviews, licences, insurance, years, prices, response times or certifications.
-- Demo or fictional business: invent what is needed, say so once, use a 555-01XX phone number, and visibly label sample reviews and sample prices.
-- Brand colours that exist are kept and worked into the concept.
-
-## Ask with choices, recommended first
-
-Use the popup or question tool if the environment has one. Otherwise ask in chat with numbered options. One question at a time, 2-3 options, recommended first and marked "(Recommended)". Wait for the answer.
-
-| When | Question | Options |
-|---|---|---|
-| Before building | "My concept: [name] - [one sentence on what the visitor sees and does]. Use it?" | Use recommended (Recommended) / I have my own idea / Show me 2 more |
-| Before images | "I will generate the images. How should we do it?" | Create them free your way (Recommended) / I will give my own images or idea / I have a paid Higgsfield plan such as Pro, I will connect its MCP |
-| Images ready | Show the key frames. "Build with these?" | Start building (Recommended) / Regenerate / I will give my own |
-| Before the video brief | "How should the hero video be briefed?" | You write the prompt (Recommended) / I will give the details / I have my own idea |
-| Video render | "You render this video yourself, free, in Google Flow with my prompt. I can only generate it if you connect a video MCP such as Higgsfield (paid, uses your credits)." | I will render it in Flow (Recommended) / I will connect Higgsfield / Use stills, no video |
-| Video received | Show first, middle and last frame. "Use this clip?" | Use it (Recommended) / I will re-render with your revised prompt / Use stills instead |
-
-The video statement is said every time, in those terms. If the user picks their own idea or assets, use them without arguing. Decide everything else yourself. If the user said not to ask questions, take the recommended option and say which you took.
+Read each file at its step.
 
 ## Invariants
 
-These are behaviours. Their form and position come from the concept.
+- The main action is reachable from every scroll position, one tap on a phone.
+- The first screen tells what this is, where, and what to do.
+- Services or menu, area or address, hours and proof exist as real text.
+- Content and the main action work if animation fails, with reduced motion, and on a mid-range phone.
+- Nobody has to finish a story, game or tool before acting.
 
-- A way to call is reachable at every scroll position, one thumb tap on mobile, using a `tel:` link.
-- The first screen tells what is done, where, and how to call.
-- Services, service area, hours and proof are findable and readable as plain text by people and search engines.
-- Everything works with JavaScript animation failed, reduced motion on, and on a mid-range phone.
-- Someone in an emergency never has to finish a story, game or tool before calling.
-
-## Tools
-
-Works in Antigravity, Claude Code, Codex and Cursor. Plain HTML, CSS and JavaScript unless the project already uses a framework. If a tool named here is missing, say what you could not do; do not claim it passed.
+Plain HTML, CSS and JavaScript unless the project already uses a framework. If you cannot do or verify something, say so. Never claim it passed.

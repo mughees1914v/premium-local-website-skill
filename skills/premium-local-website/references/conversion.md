@@ -1,25 +1,29 @@
 # Conversion Inside the Concept
 
-The customer is in a hurry. The concept may decide how things look; it may not slow down the call.
+The concept decides how things look. It may not slow down the action.
 
-## Call control
+## Main action by niche
+| Niche type | Main action | Second |
+|---|---|---|
+| Emergency trades | Call | Short form |
+| Restaurants, cafes | Reserve or order | Directions, menu |
+| Barbers, salons, dentists, clinics | Book | Call |
+| Detailing, cleaning, pool, landscaping | Get a quote or book | Call |
+| Real estate and similar | Enquire | Call |
 
-- `tel:` link on every phone number, with the number readable on desktop.
-- On phones, reachable by thumb at every scroll position, at least 48px high. It can be a dispatch tag, a valve handle, a panel key: designed, but instantly read as "call".
-- It never covers headlines, form fields or the signature interaction.
-- Say what happens on the call: who answers, what to have ready. Only claim "24/7" or response times the business confirmed.
-- Outside business hours say so honestly.
+Ask nothing; choose from the niche and the facts.
+
+## Action control
+- Calls use `tel:` links. Bookings, orders and forms use the owner's real link or service.
+- On phones, thumb reachable at every scroll position, at least 48px high, designed from the concept yet instantly understood.
+- Never covers headlines, fields or the signature interaction.
+- Say what happens next. Claim hours, 24/7 or response times only if confirmed.
 
 ## Proof
+Beside the first action, price questions and risky choices. Only true ratings, licences, years and guarantees. Sample content is labelled.
 
-Place proof where doubt happens: beside the first call action, beside price questions, beside dangerous problems. Use rating, count, licence number, years, guarantees only when true. Link to the real review source for real clients. Label demo content "Sample".
+## Forms
+Fewest fields possible, prefilled from the visitor's choices. They must really send; a demo says nothing is sent. Success and error states give the next step.
 
-## Form
-
-- Secondary to calling. Name, phone, problem. Prefill the problem from the visitor's choices in any tool.
-- It must really send (the owner's backend or a form service). In a demo, say on screen that nothing is sent.
-- Success and error states say what happens next and repeat the phone number.
-
-## Local search basics
-
-Unique title and meta description with trade and city, one H1, service and town names as real text, `LocalBusiness` structured data using only true facts, social share image, favicon, a privacy note if a form collects data.
+## Local search
+Title and description with niche and city, one H1, real text for services or menu and area, structured data with true facts only, social image, favicon, privacy note when collecting data.

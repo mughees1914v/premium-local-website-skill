@@ -1,21 +1,18 @@
 # Premium Local Website Skill
 
-Teaches an AI coding agent to build local-business websites where each site has its own concept, structure and interaction, and still gets the phone to ring.
+Teaches an AI coding agent to build websites for local businesses in any niche (plumbers, pool service, restaurants, auto detailing, dentists, barbers and more). Each site gets its own concept, page skeleton, layout and motion. There is no template.
 
-There is no page template in this skill. The agent studies the trade, invents one signature concept, and derives layout, sections, buttons, colour, type, motion and media from it. Hard quality gates reject template output.
+## Use it
 
-## What the agent does
+Open a new session and write one sentence:
 
-- Runs a concept engine before writing code and records it in `concept.md`
-- Invents the form of every section instead of filling cards
-- Checks the page outline in greybox before styling
-- Generates and matches images itself on Cloudflare's free daily allowance
-- Writes the hero video brief; you render one clip in Google Flow (or connect a paid video MCP)
-- Screenshots the result and runs swap, silhouette, button, motion, section and screenshot tests
+> I want to build a website for plumbers
+
+The agent then asks, one question at a time, about the idea, the business details, the images and the video, and builds the site.
 
 ## Install
 
-Copy the folder `skills/premium-local-website` into the skills folder of your agent:
+Copy the folder `skills/premium-local-website` into your agent's skills folder.
 
 | Agent | Project folder | Personal folder |
 |---|---|---|
@@ -24,17 +21,13 @@ Copy the folder `skills/premium-local-website` into the skills folder of your ag
 | Codex | `.agents/skills/` | `~/.agents/skills/` |
 | Cursor | `.agents/skills/` or `.cursor/skills/` | `~/.cursor/skills/` |
 
-Paths change between releases; check your agent's docs if the skill does not load. Start a new session after installing.
+Paths change between releases; check your agent's docs if the skill does not load. Remove older copies of this skill.
 
 ## Requirements
 
-- Python 3 and ffmpeg
-- A free Cloudflare account with a Workers AI API token, in `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`
-- A Google account for Flow, if you want the hero video
-
-## Try it
-
-> Build a website for a fictional plumbing company in Chandler, Arizona, with 24/7 emergency service.
+- ffmpeg (for video frames) and Python 3
+- Images: the agent's built-in image tool. If it has none, a free Cloudflare account with `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`
+- Video: a Google account for Flow, or a Higgsfield MCP (paid)
 
 ## License
 
