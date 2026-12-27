@@ -1,42 +1,25 @@
-# Call-First Conversion Layout
+# Conversion Inside the Concept
 
-Local service customers are usually in a hurry and often in an emergency. They do not read; they scan for a phone number and a reason to trust it.
+The customer is in a hurry. The concept may decide how things look; it may not slow down the call.
 
-## The phone number rules
+## Call control
 
-- Visible in the header without scrolling, on every screen size.
-- Tappable everywhere (`tel:` link), including the footer.
-- On mobile, a sticky bottom bar with one big "Call now" button. Thumb reach beats design purity.
-- The call button uses the single action color. Nothing else on the page uses that color.
+- `tel:` link on every phone number, with the number readable on desktop.
+- On phones, reachable by thumb at every scroll position, at least 48px high. It can be a dispatch tag, a valve handle, a panel key: designed, but instantly read as "call".
+- It never covers headlines, form fields or the signature interaction.
+- Say what happens on the call: who answers, what to have ready. Only claim "24/7" or response times the business confirmed.
+- Outside business hours say so honestly.
 
-## Trust placement
+## Proof
 
-Trust signals go next to every call to action, not buried on an About page:
+Place proof where doubt happens: beside the first call action, beside price questions, beside dangerous problems. Use rating, count, licence number, years, guarantees only when true. Link to the real review source for real clients. Label demo content "Sample".
 
-- Star rating + review count beside the hero call button
-- "Licensed & insured" / "24/7" / "Same-day service" as short badges under the hero
-- Reviews section before the final call section, so the last thing read before calling is proof
+## Form
 
-Never invent ratings or reviews for a real business. For a demo, label sample content as sample.
+- Secondary to calling. Name, phone, problem. Prefill the problem from the visitor's choices in any tool.
+- It must really send (the owner's backend or a form service). In a demo, say on screen that nothing is sent.
+- Success and error states say what happens next and repeat the phone number.
 
-## Headlines that convert
+## Local search basics
 
-Write to the emergency, not the company:
-
-- Weak: "Welcome to Johnson Plumbing, serving the area since 2009"
-- Strong: "Burst pipe? A plumber answers in minutes, day or night."
-
-Weak: "Quality HVAC services you can trust"
-Strong: "AC dead in this heat? Same-day repair, upfront price."
-
-One promise per headline. Specific beats superlative.
-
-## Forms
-
-- Keep forms short: name, phone, problem. Three fields maximum.
-- The form is the second option, always below or beside the call button, never instead of it.
-- After submit, show what happens next and how fast ("We call back within 15 minutes during hours").
-
-## Service area
-
-List the towns served by name. Customers check "do they come to my area?" before they call, and search engines use the same list for local ranking.
+Unique title and meta description with trade and city, one H1, service and town names as real text, `LocalBusiness` structured data using only true facts, social share image, favicon, a privacy note if a form collects data.
