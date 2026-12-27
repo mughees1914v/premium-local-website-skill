@@ -14,7 +14,7 @@ Signature interaction
 Palette source, display face, button object
 ```
 
-Read it after greyboxing, before styling. Redesign if the new site repeats an earlier signature interaction, or shares more than half of its block sequence or two or more of palette source, display face and button object. Append the entry when the site is done.
+Read it while planning the skeleton, before making images. Redesign if the new site repeats an earlier signature interaction, or shares more than half of its block sequence or two or more of palette source, display face and button object. Append the entry when the site is done.
 
 ## How to check
 Screenshot at 390x844 and 1440x900: first screen, each section, full page, and pinned scenes at 0, 50 and 100%. Look at them. If a reviewer agent is available, show it only screenshots with name and phone hidden. If you cannot screenshot, mark visual gates NOT VERIFIED.
@@ -31,6 +31,8 @@ Screenshot at 390x844 and 1440x900: first screen, each section, full page, and p
 | Screenshot | Any screen could come from a generic AI site generator, or you are unsure |
 | Five seconds | First phone screen leaves niche, place or action unclear |
 | Action | The main action needs more than one tap from anywhere, or finishing an interaction |
+| Scroll story | With video: it does not move forward with scroll, freeze on stop and reverse on scroll up, or it stutters on a throttled phone |
+| Preview | The local link does not open, or the user has no easy way to reopen it |
 | Truth | A claim, number or review is untraceable and not labelled sample |
 
 Fix, re-shoot, re-test. If Swap or Skeleton fails twice, the concept is weak: go back and tell the user.

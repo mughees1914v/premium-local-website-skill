@@ -45,7 +45,7 @@ Risk:
 
 ## 3. Choose
 
-Score 1-5 for fit to the niche, helping the visitor decide, clear in 5 seconds, smooth on a phone, media achievable. Reject anything under 3 on clarity or phone performance. Show the winner at Q1 in the user's language, without jargon.
+Score 1-5 for fit to the niche, helping the visitor decide, clear in 5 seconds, smooth on a phone, media achievable. Reject anything under 3 on clarity or phone performance. Show the winner to the user only if they brought their own idea. If they let you decide, just use it.
 
 ## 4. Derive the site
 

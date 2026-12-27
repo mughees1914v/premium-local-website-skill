@@ -1,106 +1,98 @@
 ---
 name: premium-local-website
-description: Guided, concept-driven website builder for local businesses in any niche (plumbers, pool service, restaurants, auto detailing, dentists, barbers, HVAC, roofers and more). Asks step by step about idea, details, images and video, then builds a site with its own unique structure that drives calls, bookings or orders. Use when the user wants a website, redesign or demo for a local business, or writes "start" after calling this skill.
+description: Guided builder for premium scroll-storytelling websites for local businesses in any niche. Asks a few fixed questions, creates images and video, then builds a uniquely structured site with a scroll-controlled video hero and opens a local preview. Use when the user wants a website, redesign or demo for a local business, or writes "start" after calling this skill.
 ---
 
 # Premium Local Website
 
-Two jobs, both mandatory:
+A premium storytelling website. The hero video follows the scroll, and the structure, layout, buttons, colours and motion belong to this one business. The visitor can always act at once (call, book, reserve, order or visit).
 
-1. The visitor can act at once (call, book, reserve, order or visit).
-2. The site could only belong to this business and this niche.
+**There is no default page structure.** Hero, then rows of equal cards stacked or put in a slider, is the failure this skill exists to prevent.
 
-**There is no default page structure.** Hero, then rows of equal cards, stacked one under another on a phone or put in a slider, is the failure this skill exists to prevent.
+## Questions
 
-## How a session runs
+Ask only these, in this order, with this wording. One per message, using the popup tool if there is one, otherwise numbered options. Recommended option first. If the user writes another language, you may translate. Do not add niche examples to any question. Do not ask for business details.
 
-The user calls the skill with a sentence such as "I want to build a website for plumbers", or just "start". Do not build anything yet. Ask the questions below in order.
+**1. Niche.** Only if the user's message does not name it.
+> What kind of business is this website for?
 
-### Question rules
+**2. Concept**
+> Do you have a concept idea for the website?
+1. No, you decide everything (Recommended)
+2. Yes, I have my own idea
 
-- Use the popup or question tool if there is one. Otherwise ask in chat with numbered options.
-- One question per message. Wait for the answer.
-- 2-3 options, recommended first, marked "(Recommended)". The user may always type something else.
-- Ask in the language and script the user writes in. Website content is English unless the user or the business needs another language.
-- Do not ask again what the user already said.
-- Ask nothing outside these questions unless you are blocked, or about to spend money or credits.
+Option 1: decide the concept, business name, location, phone, services and all other details yourself. **Do not report, explain or confirm any of it.** Go to question 3.
 
-### Q0. Niche (only if missing)
-"Which kind of business is the website for?" Skip if the first message names it.
+Option 2: ask "Tell me your idea." Shape it with `references/concept-engine.md` without replacing it, say plainly if part of it will not work, then ask:
+> Here is your idea as a website concept. Should I use it?
+1. Yes, use it (Recommended)
+2. I want changes
 
-### Q1. Idea
-"Do you have an idea for the website, or should I suggest one?"
-- Suggest one for me (Recommended)
-- I have my own idea
+Details the user mentions are used as given. Fill the rest yourself.
 
-Own idea: listen, then shape it with `references/concept-engine.md` without replacing it. Say plainly if part of it will be slow, confusing or unbuildable, and offer a fix.
+**3. Images**
+> How should I create the images?
+1. Create them yourself for free (Recommended)
+2. Use Higgsfield MCP (paid)
 
-Then show the concept in plain words (name, what the visitor sees and does, how the page is laid out) and ask:
-- Use this (Recommended)
-- Show me a different one
-- I want changes
+**4. Image approval.** Always show the images first, even when the user let you decide.
+> Here are your images. Do you approve them?
+1. Yes, continue (Recommended)
+2. Regenerate them
+3. I will give my own images
 
-Do not go on until it is approved.
+**5. Video**
+> How should the video be made?
+1. I will make it myself in Google Flow (Recommended)
+2. Use Higgsfield MCP (paid)
+3. No video, use images only (the website will not be a storytelling website)
 
-### Q2. Details
-"Business name, city, phone, services and hours. Will you give them, or should I fill them in?"
-- Fill them in with sample details (Recommended)
-- I will give the details
+Flow: send the start image, end image, filled prompt and short steps with:
+> Here are your start image, end image and video prompt. Create the video in Google Flow and send me the file. I will start coding after I receive it.
 
-Sample details are international by default: USA, UK or Canada (Australia also fine), matching currency, spelling and units. Use another country only if the user asks. Rules:
-- Fictional business name. Fictional phone numbers only: 555-0100 to 555-0199 (US, Canada), 020 7946 0000-0999 or 07700 900000-900999 (UK), ACMA drama numbers (Australia).
-- Sample reviews and prices are visibly labelled "Sample". No invented licence numbers or certifications.
-- Real client: use only what the user supplies. Never invent anything about a real business; leave it out.
+Then stop and wait.
 
-### Q3. Images
-"How should the images be made?"
-- I will create them myself, free (Recommended)
-- Use Higgsfield (connect its MCP; needs a paid plan and uses your credits)
+**Before every paid generation**
+> This will use [number] Higgsfield credits. Should I continue?
+1. Yes, continue
+2. No, use the free method
 
-The user can also hand over their own images at any time.
+If the user says "decide everything" or "just build it" at any point, skip the concept questions and use free image creation. Image approval, the video hand-off and paid confirmations still happen.
 
-### Q4. Images ready
-Show the key frames.
-- Start with these (Recommended)
-- Regenerate
-- I will give my own
+The only other interruption allowed is a setup you cannot work without (a missing tool or token, an MCP not connected, a broken video file).
 
-### Q5. Video
-Say what applies, briefly:
-"For the video you have two ways. You render it free in Google Flow: I give you the start image, end image and prompt, you generate it and give me the file. I cannot operate Flow for you. Or I generate it through Higgsfield MCP, which is paid and uses your credits."
-- I will render it in Flow (Recommended)
-- Use Higgsfield
-- No video, use still images
+## Order of work
 
-If Higgsfield is already connected, do not ask to connect it again: name the option "Use the connected Higgsfield". State model and cost and get a yes before every paid generation.
+**No website code, not even a greybox, until the images are approved and the video file has arrived** (or the user chose images only).
 
-### Q6. Video received
-Show the first, middle and last frame.
-- Use it (Recommended)
-- I will render it again
-- Use still images instead
+| Step | Do | Read |
+|---|---|---|
+| After Q2 | Record concept and facts in `concept.md` | `references/concept-engine.md` |
+| Before images | Plan skeleton, sections and design tokens on paper; compare with earlier sites | `references/section-invention.md`, `references/design-system.md`, `references/anti-slop.md`, `references/quality-gates.md` |
+| Q3 to Q5 | Images, approval, video | `references/media-pipeline.md` |
+| Build | Code the site, no more questions | `references/motion-and-performance.md`, `references/conversion.md` |
+| Check | Run local server, preview, pass every gate, fix | `references/quality-gates.md` |
+| Hand over | Show the preview | below |
 
-If the concept needs no video, skip Q5 and Q6 and say so in one line.
+## Scroll storytelling (when there is a video)
 
-## Then build
+- Scroll down moves the story forward, stopping freezes it, scroll up reverses it.
+- Use `assets/scroll-hero.js` with extracted frames. Never autoplay the hero and never scrub `video.currentTime`.
+- The hero is the only fixed part between sites. Its composition, text placement, crop and the whole page below change every time.
 
-| Step | Do | Read | Output |
-|---|---|---|---|
-| After Q1 | Invent and record the concept | `references/concept-engine.md` | `concept.md` |
-| After Q2 | Invent sections and design language | `references/section-invention.md`, `references/design-system.md`, `references/anti-slop.md` | section map, tokens |
-| Before images | Greybox the page, compare its skeleton with earlier sites | `references/quality-gates.md` | unstyled page |
-| Q3-Q6 | Make media | `references/media-pipeline.md` | `media/` |
-| Build | Code the site | `references/motion-and-performance.md`, `references/conversion.md` | site |
-| Finish | Pass every gate | `references/quality-gates.md` | `qa-report.md` |
+With images only: build a still-image site with its own unique skeleton. Do not call it a storytelling site.
 
-Read each file at its step.
+## Preview and hand over
 
-## Invariants
+1. Serve the site folder with `python3 -m http.server 8000 --bind 127.0.0.1` (use `python` on Windows) and keep it running.
+2. Open it in your built-in browser if you have one and show it. Otherwise give the link `http://localhost:8000`.
+3. Put `preview.bat` (Windows) and `preview.sh` in the site folder so the user can reopen it with one double-click or command. Both change to their own folder, open the link and start the server.
+4. Tell the user in a few lines the link, how to reopen it, the concept, what is sample content, what the owner must supply and what you could not verify.
 
-- The main action is reachable from every scroll position, one tap on a phone.
-- The first screen tells what this is, where, and what to do.
-- Services or menu, area or address, hours and proof exist as real text.
-- Content and the main action work if animation fails, with reduced motion, and on a mid-range phone.
-- Nobody has to finish a story, game or tool before acting.
+## Rules that always hold
 
-Plain HTML, CSS and JavaScript unless the project already uses a framework. If you cannot do or verify something, say so. Never claim it passed.
+- The main action is one tap away from every scroll position on a phone.
+- The first screen says what this is, where, and what to do.
+- Sample details are international (USA, UK or Canada unless told otherwise) with matching currency and spelling. Fictional phones only: 555-0100 to 555-0199, or 020 7946 0000-0999 and 07700 900000-900999 in the UK. Sample reviews and prices are labelled "Sample". No invented licences. Never invent facts about a real business.
+- Plain HTML, CSS and JavaScript unless the project already uses a framework.
+- Never claim a check passed if you did not run it.

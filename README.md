@@ -4,11 +4,11 @@ Teaches an AI coding agent to build websites for local businesses in any niche (
 
 ## Use it
 
-Open a new session and write one sentence:
+Open a new session, call the skill and write what you want:
 
-> I want to build a website for plumbers
+> I want to build a [niche] website
 
-The agent then asks, one question at a time, about the idea, the business details, the images and the video, and builds the site.
+The agent asks about the concept, images and video, then builds the site and opens a local preview. Choosing a video gives a scroll-controlled storytelling hero; images only gives a still site.
 
 ## Install
 

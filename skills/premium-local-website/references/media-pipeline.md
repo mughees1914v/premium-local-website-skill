@@ -4,7 +4,7 @@ Media carries the mechanism. List every asset in `concept.md` with where it is u
 
 ## Images
 
-Follow the answer to Q3.
+Follow the answer to question 3.
 
 **Free (default), in this order:**
 1. Your own built-in image generation tool, if you have one. Use the master frame as a reference for every other state.
@@ -24,7 +24,7 @@ Always:
 
 ## Video
 
-Follow the answer to Q5. For Flow give the user the start image, end image and this prompt, filled in:
+Follow the answer to question 5. For Flow give the user the start image, end image and this prompt, filled in:
 
 ```
 Camera: [locked, no movement | one slow move that follows the subject]
@@ -37,4 +37,5 @@ Photorealistic. 8 seconds. 16:9.
 - Then steps in plain words: open Google Flow, choose video from frames, add both images, paste the prompt, generate, download, put the file at `media/hero.mp4`.
 - Flow's free daily credits, models and eligibility change; tell the user to check what Flow shows. If no end-frame option is offered, use the start frame and describe the end.
 - One clip by default. If a second is truly needed, say why before credits are spent.
-- No video: wipe or crossfade between matched stills.
+- The clip must read well frame by frame and backwards, because scroll controls it.
+- Images only: no scroll story; use the stills inside a uniquely structured page.

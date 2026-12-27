@@ -18,7 +18,7 @@ Fluids ease, switches snap, heavy doors start slowly. Scroll-linked motion follo
 - Animate `transform`, `opacity`, small `clip-path` or canvas, never layout.
 
 ## Scroll-driven video
-Never scrub `video.currentTime` from scroll; it stutters on phones. Draw extracted frames on a `<canvas>`.
+Never scrub `video.currentTime` from scroll; it stutters on phones. Draw extracted frames on a `<canvas>` with `assets/scroll-hero.js` (copy it into the site; its header shows the markup). Pass phone or desktop `src` and `count` using `matchMedia`. Set `count` to the number of files actually produced.
 
 ```bash
 mkdir -p frames/m frames/d
@@ -31,8 +31,6 @@ ffmpeg -i media/hero.mp4 -vf "fps=15,scale='min(1280,iw)':-2" -c:v libwebp -qual
 - Device pixel ratio capped at 2 and never above frame size.
 - Do not keep all frames as decoded bitmaps.
 - With Save-Data, show key stills.
-
-A clip that just plays uses `<video muted playsinline autoplay loop preload="metadata" poster="...">`.
 
 ## Budgets
 | Item | Phone | Desktop |
