@@ -22,20 +22,21 @@ Never scrub `video.currentTime` from scroll; it stutters on phones. Draw extract
 
 ```bash
 mkdir -p frames/m frames/d
-ffmpeg -i media/hero.mp4 -vf "fps=9,crop=ih*4/5:ih,scale='min(720,iw)':-2" -c:v libwebp -quality 62 -f image2 frames/m/%03d.webp
-ffmpeg -i media/hero.mp4 -vf "fps=15,scale='min(1280,iw)':-2" -c:v libwebp -quality 68 -f image2 frames/d/%03d.webp
+ffmpeg -i media/hero.mp4 -vf "fps=12,crop=ih*9/16:ih,scale=608:-2" -c:v libwebp -quality 55 -f image2 frames/m/%03d.webp
+ffmpeg -i media/hero.mp4 -vf "fps=15,scale='min(1280,iw)':-2" -c:v libwebp -quality 62 -f image2 frames/d/%03d.webp
 ```
-- Check the phone crop keeps the subject.
+- A centred phone crop often loses the subject. Look at the frames and set the crop x position per clip.
+- Frame count sets smoothness: about 130 to 180 frames for two clips. Use about 3 pinned screen heights on phones, 4 on desktop.
 - First frame is a normal `<img>`; load every 4th frame next, then fill in.
-- Draw the nearest loaded frame, only when the index changes.
+- The script eases toward the scroll position and blends neighbouring frames. Keep scroll work inside it: no per-frame framework re-renders, blend modes, blur or backdrop filters over the canvas.
 - Device pixel ratio capped at 2 and never above frame size.
-- Do not keep all frames as decoded bitmaps.
 - With Save-Data, show key stills.
+- Test on a throttled phone profile, slow and fast, both directions. Then ask the user to try it on a real phone; a desktop test does not prove phone smoothness.
 
 ## Budgets
 | Item | Phone | Desktop |
 |---|---|---|
-| Frame sequence | 3 MB | 6 MB |
+| Frame sequence | 5 MB | 10 MB |
 | Single image | 150 KB | 300 KB |
 | JavaScript gzipped | 100 KB | 150 KB |
 | Before first useful paint | 500 KB | 800 KB |

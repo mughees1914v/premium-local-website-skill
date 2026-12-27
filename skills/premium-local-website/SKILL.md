@@ -1,6 +1,6 @@
 ---
 name: premium-local-website
-description: Guided builder for premium scroll-storytelling websites for local businesses in any niche. Asks a few fixed questions, creates images and video, then builds a uniquely structured site with a scroll-controlled video hero and opens a local preview. Use when the user wants a website, redesign or demo for a local business, or writes "start" after calling this skill.
+description: Guided builder for premium scroll-storytelling websites for local businesses in any niche. Asks a few fixed questions in popups, creates detailed image and video prompts, two hero clips, then builds a uniquely structured site with a scroll-controlled video hero and opens a local preview. Use when the user wants a website, redesign or demo for a local business, or writes "start" after calling this skill.
 ---
 
 # Premium Local Website
@@ -9,31 +9,51 @@ A premium storytelling website. The hero video follows the scroll, and the struc
 
 **There is no default page structure.** Hero, then rows of equal cards stacked or put in a slider, is the failure this skill exists to prevent.
 
+## Finish the job
+
+The user only answers the questions, checks the images, supplies the videos (if they make them) and opens the finished site. Those, plus paid confirmations and making images in Meta AI when your own image generation is not possible (see `references/media-pipeline.md`), are the only places you may stop.
+
+- Once the videos have arrived (or images only was chosen), keep working until the site is built, checked and serving on localhost. Do not end your turn to report progress, ask "should I continue?" or present a plan.
+- When something fails, solve it yourself: retry once, then use another way that needs nothing from the user. Install missing free tools yourself. If one part still cannot be done, finish everything else and name it in the final message.
+- Never hand the user a setup task, account or command to run when another way exists.
+
+## Before the first question
+
+Silently check `ffmpeg` and Python, so nothing breaks mid-build. Install what is missing (`winget install Gyan.FFmpeg` on Windows, `brew install ffmpeg` on macOS, or `pip install imageio-ffmpeg` and use its bundled binary). Without Python, serve the site with `npx --yes serve`.
+
+Keep `progress.md` in the site folder: the answers, the current step, what is done and what comes next. Update it after every step. If it already exists, continue from there without asking the earlier questions again.
+
 ## Questions
 
-Ask only these, in this order, with this wording. One per message, using the popup tool if there is one, otherwise numbered options. Recommended option first. If the user writes another language, you may translate. Do not add niche examples to any question. Do not ask for business details.
+Start asking as soon as the skill is called. The user does not need to type anything else.
 
-**1. Niche.** Only if the user's message does not name it.
-> What kind of business is this website for?
+**How to ask.** Use the question popup tool: `ask_question` in Antigravity, `AskUserQuestion` in Claude Code, or your agent's equivalent. Never ask in plain chat when such a tool exists. One question per popup. Recommended option first, marked "(Recommended)". Every question must accept a typed answer: popup tools add that field themselves, so do not add an "Other" option. With no popup tool, print numbered options and end with "or type your own answer". A typed answer is followed like any option. Every popup question, option and hint is always in English, worded as written here, even when the user writes in another language or Roman Urdu. This also covers popups in the reference files. Do not ask for business details.
+
+**1. Business.** Skip if the request already names it.
+> Which business should the website be for?
+1. You decide (Recommended)
+2. I have one
+
+Option 2 with no name typed: ask "What kind of business is it?"
 
 **2. Concept**
-> Do you have a concept idea for the website?
-1. No, you decide everything (Recommended)
-2. Yes, I have my own idea
+> Do you have an idea for what kind of website to build in this niche?
+1. No, you decide (Recommended)
+2. Yes, I have an idea
 
 Option 1: decide the concept, business name, location, phone, services and all other details yourself. **Do not report, explain or confirm any of it.** Go to question 3.
 
-Option 2: ask "Tell me your idea." Shape it with `references/concept-engine.md` without replacing it, say plainly if part of it will not work, then ask:
+Option 2: ask for the idea if it was not typed. Shape it with `references/concept-engine.md` without replacing it, say plainly if part of it will not work, then ask:
 > Here is your idea as a website concept. Should I use it?
 1. Yes, use it (Recommended)
 2. I want changes
 
-Details the user mentions are used as given. Fill the rest yourself.
-
-**3. Images**
+**3. Images.** First check whether a Higgsfield MCP is connected.
 > How should I create the images?
 1. Create them yourself for free (Recommended)
-2. Use Higgsfield MCP (paid)
+2. Use Higgsfield MCP (paid credits)
+
+If option 2 is chosen and it is not connected, give short connect steps (MCP URL `https://mcp.higgsfield.ai/mcp`) and offer the free method.
 
 **4. Image approval.** Always show the images first, even when the user let you decide.
 > Here are your images. Do you approve them?
@@ -41,43 +61,55 @@ Details the user mentions are used as given. Fill the rest yourself.
 2. Regenerate them
 3. I will give my own images
 
-**5. Video**
-> How should the video be made?
-1. I will make it myself in Google Flow (Recommended)
-2. Use Higgsfield MCP (paid)
-3. No video, use images only (the website will not be a storytelling website)
+A typed answer describes changes: apply them, show the images again and repeat this question until approved.
 
-Flow: send the start image, end image, filled prompt and short steps with:
-> Here are your start image, end image and video prompt. Create the video in Google Flow and send me the file. I will start coding after I receive it.
+**5. Video.** The recommended option depends on the connection.
+> How should the two videos be made?
+
+Higgsfield connected:
+1. Generate them with Higgsfield MCP (Recommended)
+2. Give me the prompts, I will make them myself
+3. No video, images only (not a storytelling website)
+
+Higgsfield not connected:
+1. Give me the prompts, I will make them myself (Recommended). Hint: Google Flow gives free daily credits (50 a day, check what your account shows)
+2. Use Higgsfield MCP (paid)
+3. No video, images only (not a storytelling website)
+
+Self-made route: send the frames, both filled prompts and short steps with:
+> Here are your frames and two video prompts. Create both videos and send me the files. I will start coding after I receive them.
 
 Then stop and wait.
 
-**Before every paid generation**
-> This will use [number] Higgsfield credits. Should I continue?
+**Before every paid generation**, images or video, get the real cost from the MCP's cost tool (and the balance if available), then ask:
+> This [images / videos] will use [number] Higgsfield credits (balance: [number]). Should I continue?
 1. Yes, continue
 2. No, use the free method
 
+Never generate anything paid without a yes for that specific batch. A retry is a new batch.
+
 If the user says "decide everything" or "just build it" at any point, skip the concept questions and use free image creation. Image approval, the video hand-off and paid confirmations still happen.
 
-The only other interruption allowed is a setup you cannot work without (a missing tool or token, an MCP not connected, a broken video file).
+After the videos arrive or are approved, ask nothing more. A broken or unusable video file is the only other reason to go back to the user.
 
 ## Order of work
 
-**No website code, not even a greybox, until the images are approved and the video file has arrived** (or the user chose images only).
+**No website code, not even a greybox, until the images are approved and the both video files have arrived** (or the user chose images only).
 
 | Step | Do | Read |
 |---|---|---|
 | After Q2 | Record concept and facts in `concept.md` | `references/concept-engine.md` |
 | Before images | Plan skeleton, sections and design tokens on paper; compare with earlier sites | `references/section-invention.md`, `references/design-system.md`, `references/anti-slop.md`, `references/quality-gates.md` |
-| Q3 to Q5 | Images, approval, video | `references/media-pipeline.md` |
+| Q3 to Q5 | Frames, approval, two videos | `references/media-pipeline.md`, `references/prompting.md` |
 | Build | Code the site, no more questions | `references/motion-and-performance.md`, `references/conversion.md` |
 | Check | Run local server, preview, pass every gate, fix | `references/quality-gates.md` |
 | Hand over | Show the preview | below |
 
 ## Scroll storytelling (when there is a video)
 
+- The hero is a story told by two 5 to 6 second clips joined end to end: clip A sets up and breaks, clip B solves and pays off.
 - Scroll down moves the story forward, stopping freezes it, scroll up reverses it.
-- Use `assets/scroll-hero.js` with extracted frames. Never autoplay the hero and never scrub `video.currentTime`.
+- Use `assets/scroll-hero.js` with frames extracted from the joined clips. Never autoplay the hero and never scrub `video.currentTime`.
 - The hero is the only fixed part between sites. Its composition, text placement, crop and the whole page below change every time.
 
 With images only: build a still-image site with its own unique skeleton. Do not call it a storytelling site.
@@ -85,9 +117,10 @@ With images only: build a still-image site with its own unique skeleton. Do not 
 ## Preview and hand over
 
 1. Serve the site folder with `python3 -m http.server 8000 --bind 127.0.0.1` (use `python` on Windows) and keep it running.
-2. Open it in your built-in browser if you have one and show it. Otherwise give the link `http://localhost:8000`.
-3. Put `preview.bat` (Windows) and `preview.sh` in the site folder so the user can reopen it with one double-click or command. Both change to their own folder, open the link and start the server.
-4. Tell the user in a few lines the link, how to reopen it, the concept, what is sample content, what the owner must supply and what you could not verify.
+2. Request the link yourself and confirm it answers. Open it in your built-in browser if you have one. Always give the link `http://localhost:8000` (change the port if it is busy).
+3. Tell the user not to double-click `index.html`: opened as a file, the page can show blank.
+4. Put `preview.bat` (Windows) and `preview.sh` in the site folder so the user can reopen it with one double-click or command. Both change to their own folder, open the link and start the server.
+5. Tell the user in a few lines the link, how to reopen it, the concept, what is sample content, what the owner must supply and what you could not verify.
 
 ## Rules that always hold
 

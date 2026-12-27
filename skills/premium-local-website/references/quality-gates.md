@@ -35,7 +35,7 @@ Screenshot at 390x844 and 1440x900: first screen, each section, full page, and p
 | Preview | The local link does not open, or the user has no easy way to reopen it |
 | Truth | A claim, number or review is untraceable and not labelled sample |
 
-Fix, re-shoot, re-test. If Swap or Skeleton fails twice, the concept is weak: go back and tell the user.
+Fix, re-shoot, re-test. If Swap or Skeleton fails twice, the concept is weak: rework the concept and layout yourself, without stopping, and mention it in the final message.
 
 ## Function
 - [ ] 360px has no horizontal scroll, clipping or covered controls

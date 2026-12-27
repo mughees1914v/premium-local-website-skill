@@ -39,7 +39,7 @@ The one signature interaction:
 How the page is laid out (not a list of sections):
 Why only this niche:
 Why only this business:
-Media needed (one video clip at most by default):
+Media needed (three keyframes and two clips for the hero):
 Risk:
 ```
 

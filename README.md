@@ -8,7 +8,7 @@ Open a new session, call the skill and write what you want:
 
 > I want to build a [niche] website
 
-The agent asks about the concept, images and video, then builds the site and opens a local preview. Choosing a video gives a scroll-controlled storytelling hero; images only gives a still site.
+The agent asks in popups (every question also takes a typed answer): business, concept, images, image approval, video. Paid generation always waits for your approval with the credit cost. With video, the hero is a scroll-controlled story made from two 5 to 6 second clips; images only gives a still site. At the end you get a `http://localhost:8000` preview link.
 
 ## Install
 
@@ -26,7 +26,7 @@ Paths change between releases; check your agent's docs if the skill does not loa
 ## Requirements
 
 - ffmpeg (for video frames) and Python 3
-- Images: the agent's built-in image tool. If it has none, a free Cloudflare account with `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN`
+- Images: the agent's built-in image tool (for example in Antigravity). If it has none or runs out of quota, the skill gives you prompts to use in Meta AI, or you can use Higgsfield MCP (paid). No API key setup.
 - Video: a Google account for Flow, or a Higgsfield MCP (paid)
 
 ## License

@@ -45,3 +45,11 @@ This is a way of thinking, not a menu to rotate.
 ```
 
 Neighbouring rows may not share a form or composition.
+
+## Placement is part of the structure
+
+Decide afresh for each site, from the concept: where the brand mark sits, where hero text sits, where the main action lives, which edge or axis content follows, what overlaps what, and where the page ends. Write these five in `concept.md` and the skeleton log. At least three must differ from the previous site.
+
+## What the level looks like
+
+The bar is a page that reads as one object or journey: an instrument the visitor turns, a route drawn through a house, a wall they can see into. These are examples of level only. Never rebuild them.
