@@ -22,6 +22,23 @@ If the user gives you a demo or fictional business, invent realistic details and
 
 Do not interrogate the user. If they only say "make a plumber website", choose the story idea, the colors, and the structure yourself and build it. Ask only for what you truly cannot invent: the real business name and phone number for a real client site.
 
+## Ask with choices, recommend first
+
+At the few moments where the user's taste matters, ask ONE short question with 2–3 options, and mark your recommendation first. If your environment has a popup/question UI with selectable options, use it; otherwise ask in chat with numbered options. Never ask open-ended essay questions.
+
+Ask at these moments only:
+
+1. **Story idea** (before building): "I recommend [your chosen story, e.g. flooded kitchen → dry and calm]. Use this, or do you have your own idea?" Options: *Use recommended (Recommended)* / *I have my own idea* / *Show me 2 more ideas*.
+2. **Images ready** (after generating): show the problem and relief frames. "Images are ready. Start building with these, or regenerate?" Options: *Start building (Recommended)* / *Regenerate images* / *I will give my own images*.
+3. **Hero video** (when the site needs the clip): "The site is ready for the hero video. I wrote the exact prompt for Google Flow's free tier." Options: *I will render it in Flow* / *Use still images instead* / *I have a paid video MCP, generate it yourself*.
+
+Rules:
+
+- One question at a time. Wait for the answer.
+- The recommended option is always first and marked "(Recommended)".
+- If the user picks "my own idea/images", use theirs and continue without arguing.
+- Everything else — colors, layout, headlines, services — you decide yourself. Do not ask.
+
 ## Media: you make the images, the user makes one video
 
 Follow `references/media-pipeline.md`. In short:
